@@ -1,0 +1,1292 @@
+{
+  "schema": "antique-trial-transcription/1",
+  "title": "《千葉県医学校ニテ卒業証書授与ニ付三宅医学部長臨場ノ件》（東京大學文書館 S0001/Mo082/0082）轉錄 / Attendance of the Medical Faculty Dean at the Chiba Medical School Graduation Ceremony: Transcription from The University of Tokyo Archives",
+  "version": "0.2.0",
+  "publication_status": "version-doi-assigned-before-publication",
+  "quality": "all-canvas-image-adjudicated",
+  "human_full_collation": "not-performed",
+  "source": {
+    "title": "千葉県医学校ニテ卒業証書授与ニ付三宅医学部長臨場ノ件",
+    "catalogue": "https://da.dl.itc.u-tokyo.ac.jp/portal/assets/2fa28a4b-df8d-4bd1-9d8b-88d523aef856",
+    "manifest": "https://uta.u-tokyo.ac.jp/uta/iiif/2/79d49f0a53291a9ab046f0611288dab6/manifest",
+    "manifest_sha256": "495ed79113771651077326eb5ecab57e20128b76866ad7fc2f3e0d21e823bb98",
+    "institution": "The University of Tokyo Archives",
+    "shelfmark": "S0001/Mo082/0082",
+    "language": "ja"
+  },
+  "pages": [
+    {
+      "id": "https://uta.u-tokyo.ac.jp/uta/iiif/2/79d49f0a53291a9ab046f0611288dab6/canvas/p1",
+      "label": "1",
+      "image_sha256": "2e8a09beb4d689262da61e4337f92e1fb5033218210e096e77a414863d833fda",
+      "state": "reviewed",
+      "note": "右葉為相鄰前件落款，不入本件讀序。左葉正文三行及批核職名獨立分區；朱印、押記、葉碼及外緣殘字保留。",
+      "columns": [
+        {
+          "id": "p0001-r001",
+          "layer": "paratext",
+          "text": "□",
+          "in_reading": false,
+          "bbox": [
+            680,
+            70,
+            1139,
+            844
+          ],
+          "uncertainties": [],
+          "gaps": [
+            {
+              "offset": 0,
+              "extent": "unknown",
+              "reason": "此框隔離前件收尾，非不識字的缺字，而是件界排除。"
+            }
+          ],
+          "marks": [
+            {
+              "after": 0,
+              "kind": "excluded-adjacent-document",
+              "form": "前件落款區",
+              "position": "右葉整面",
+              "certainty": "確見形跡；文字未定",
+              "display": ""
+            }
+          ]
+        },
+        {
+          "id": "p0001-l001",
+          "layer": "paratext",
+          "text": "總理",
+          "in_reading": false,
+          "bbox": [
+            628,
+            241,
+            664,
+            359
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0001-l002",
+          "layer": "paratext",
+          "text": "仝心得",
+          "in_reading": false,
+          "bbox": [
+            568,
+            241,
+            607,
+            359
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0001-l003",
+          "layer": "paratext",
+          "text": "仝補助",
+          "in_reading": false,
+          "bbox": [
+            506,
+            241,
+            544,
+            359
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0001-l004",
+          "layer": "paratext",
+          "text": "幹事",
+          "in_reading": false,
+          "bbox": [
+            446,
+            281,
+            482,
+            369
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0001-l008",
+          "layer": "paratext",
+          "text": "庶務課主任",
+          "in_reading": false,
+          "bbox": [
+            626,
+            543,
+            663,
+            728
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0001-l009",
+          "layer": "paratext",
+          "text": "仝常務掛",
+          "in_reading": false,
+          "bbox": [
+            568,
+            543,
+            607,
+            728
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0001-l010",
+          "layer": "paratext",
+          "text": "□原助□",
+          "in_reading": false,
+          "bbox": [
+            536,
+            621,
+            569,
+            713
+          ],
+          "uncertainties": [
+            {
+              "start": 0,
+              "end": 1,
+              "reading": "□",
+              "candidates": [
+                "杉",
+                "松"
+              ],
+              "reason": "首字疑木旁但細筆不足。"
+            }
+          ],
+          "gaps": [
+            {
+              "offset": 0,
+              "extent": "unknown",
+              "reason": "兩處獨立草寫字的形體不明確，分別保留缺位。"
+            },
+            {
+              "offset": 3,
+              "extent": "unknown",
+              "reason": "兩處獨立草寫字的形體不明確，分別保留缺位。"
+            }
+          ],
+          "marks": []
+        },
+        {
+          "id": "p0001-l005",
+          "layer": "main",
+          "text": "別紙之通專門學務局長ヨリ照會有之候付",
+          "in_reading": true,
+          "bbox": [
+            376,
+            241,
+            424,
+            814
+          ],
+          "uncertainties": [
+            {
+              "start": 16,
+              "end": 18,
+              "reading": "候付",
+              "candidates": [
+                "候得共"
+              ],
+              "reason": "末段相連，付字底筆暫讀。"
+            }
+          ],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0001-l006",
+          "layer": "main",
+          "text": "差支無之義ニ就テ三宅醫學部長ニハ當掛ヨリ",
+          "in_reading": true,
+          "bbox": [
+            316,
+            241,
+            364,
+            814
+          ],
+          "uncertainties": [
+            {
+              "start": 6,
+              "end": 7,
+              "reading": "就",
+              "candidates": [
+                "付"
+              ],
+              "reason": "ニ字後草體兩候。"
+            },
+            {
+              "start": 18,
+              "end": 20,
+              "reading": "ヨリ",
+              "candidates": [
+                "ヨ"
+              ],
+              "reason": "行下小筆相連暫讀。"
+            }
+          ],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0001-l007",
+          "layer": "main",
+          "text": "通知致且右按文部省ヘハ回答相成度",
+          "in_reading": true,
+          "bbox": [
+            253,
+            241,
+            301,
+            790
+          ],
+          "uncertainties": [
+            {
+              "start": 10,
+              "end": 11,
+              "reading": "ハ",
+              "candidates": [
+                "可"
+              ],
+              "reason": "省ヘ之後簡筆存疑。"
+            },
+            {
+              "start": 13,
+              "end": 16,
+              "reading": "相成度",
+              "candidates": [],
+              "reason": "行尾三字草體存疑。"
+            }
+          ],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0001-l012",
+          "layer": "paratext",
+          "text": "□",
+          "in_reading": false,
+          "bbox": [
+            621,
+            146,
+            656,
+            219
+          ],
+          "uncertainties": [],
+          "gaps": [
+            {
+              "offset": 0,
+              "extent": "unknown",
+              "reason": "朱色長方印字不清。"
+            }
+          ],
+          "marks": [
+            {
+              "after": 0,
+              "kind": "stamp",
+              "form": "直式長方朱印",
+              "position": "頂欄右上",
+              "certainty": "確見形跡；文字未定",
+              "display": ""
+            }
+          ]
+        },
+        {
+          "id": "p0001-l011",
+          "layer": "paratext",
+          "text": "□",
+          "in_reading": false,
+          "bbox": [
+            622,
+            366,
+            669,
+            451
+          ],
+          "uncertainties": [],
+          "gaps": [
+            {
+              "offset": 0,
+              "extent": "unknown",
+              "reason": "黑筆押書內文字不判。"
+            }
+          ],
+          "marks": [
+            {
+              "after": 0,
+              "kind": "signature",
+              "form": "黑色大押記",
+              "position": "總理欄下",
+              "certainty": "確見形跡；文字未定",
+              "display": ""
+            }
+          ]
+        },
+        {
+          "id": "p0001-l013",
+          "layer": "paratext",
+          "text": "□",
+          "in_reading": false,
+          "bbox": [
+            578,
+            704,
+            603,
+            735
+          ],
+          "uncertainties": [],
+          "gaps": [
+            {
+              "offset": 0,
+              "extent": "unknown",
+              "reason": "右小圓朱印篆字難辨。"
+            }
+          ],
+          "marks": [
+            {
+              "after": 0,
+              "kind": "stamp",
+              "form": "右圓朱印",
+              "position": "仝常務掛下",
+              "certainty": "確見形跡；文字未定",
+              "display": ""
+            }
+          ]
+        },
+        {
+          "id": "p0001-l016",
+          "layer": "paratext",
+          "text": "□",
+          "in_reading": false,
+          "bbox": [
+            540,
+            705,
+            567,
+            737
+          ],
+          "uncertainties": [],
+          "gaps": [
+            {
+              "offset": 0,
+              "extent": "unknown",
+              "reason": "左小圓朱印篆字難辨。"
+            }
+          ],
+          "marks": [
+            {
+              "after": 0,
+              "kind": "stamp",
+              "form": "左圓朱印",
+              "position": "小字職名下",
+              "certainty": "確見形跡；文字未定",
+              "display": ""
+            }
+          ]
+        },
+        {
+          "id": "p0001-l014",
+          "layer": "paratext",
+          "text": "二百八十三",
+          "in_reading": false,
+          "bbox": [
+            239,
+            385,
+            258,
+            434
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0001-l015",
+          "layer": "paratext",
+          "text": "東□",
+          "in_reading": false,
+          "bbox": [
+            228,
+            605,
+            247,
+            804
+          ],
+          "uncertainties": [],
+          "gaps": [
+            {
+              "offset": 1,
+              "extent": "unknown",
+              "reason": "欄邊藍印被疊頁遮住，後段不可判。"
+            }
+          ],
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "https://uta.u-tokyo.ac.jp/uta/iiif/2/79d49f0a53291a9ab046f0611288dab6/canvas/p2",
+      "label": "2",
+      "image_sha256": "eb4e2124291eb2ff44f93134ed661417c94a5641cc6a2047aa90b28b54a3b703",
+      "state": "reviewed",
+      "note": "藍格右葉為答覆案，左葉落款。本文末段重筆改稿保留局部疑缺及獨立旁寫；日期月份存疑，朱書數碼亦保留疑讀。",
+      "columns": [
+        {
+          "id": "p0002-r001",
+          "layer": "main",
+          "text": "本月廿四日千葉縣立醫學校卒業証書授與",
+          "in_reading": true,
+          "bbox": [
+            1034,
+            242,
+            1081,
+            817
+          ],
+          "uncertainties": [
+            {
+              "start": 14,
+              "end": 15,
+              "reading": "証",
+              "candidates": [
+                "證"
+              ],
+              "reason": "原字右部似正。"
+            },
+            {
+              "start": 17,
+              "end": 18,
+              "reading": "與",
+              "candidates": [
+                "与"
+              ],
+              "reason": "末字略筆。"
+            }
+          ],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0002-r002",
+          "layer": "main",
+          "text": "式舉行之節東京大學醫學部長三宅秀",
+          "in_reading": true,
+          "bbox": [
+            971,
+            242,
+            1017,
+            817
+          ],
+          "uncertainties": [
+            {
+              "start": 1,
+              "end": 2,
+              "reading": "舉",
+              "candidates": [
+                "挙"
+              ],
+              "reason": "原字筆畫草化，舉為暫讀。"
+            }
+          ],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0002-r003",
+          "layer": "main",
+          "text": "臨塲方御照會之趣了承右ハ本學ニ於",
+          "in_reading": true,
+          "bbox": [
+            910,
+            242,
+            956,
+            815
+          ],
+          "uncertainties": [
+            {
+              "start": 2,
+              "end": 3,
+              "reading": "方",
+              "candidates": [
+                "之儀"
+              ],
+              "reason": "塲後草寫字筆勢難判。"
+            }
+          ],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0002-r004",
+          "layer": "main",
+          "text": "テハ異存無之旨本人ニハ豫メ通報相濟",
+          "in_reading": true,
+          "bbox": [
+            848,
+            242,
+            894,
+            815
+          ],
+          "uncertainties": [
+            {
+              "start": 2,
+              "end": 4,
+              "reading": "異存",
+              "candidates": [
+                "差支"
+              ],
+              "reason": "行首二字草寫暫讀。"
+            },
+            {
+              "start": 15,
+              "end": 17,
+              "reading": "相濟",
+              "candidates": [
+                "致候"
+              ],
+              "reason": "末段連筆仍有疑。"
+            }
+          ],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0002-r005",
+          "layer": "main",
+          "text": "得共出張費ハ御省ヨリ御□",
+          "in_reading": true,
+          "bbox": [
+            786,
+            242,
+            832,
+            816
+          ],
+          "uncertainties": [
+            {
+              "start": 4,
+              "end": 5,
+              "reading": "費",
+              "candidates": [
+                "等"
+              ],
+              "reason": "費字草寫暫讀。"
+            }
+          ],
+          "gaps": [
+            {
+              "offset": 11,
+              "extent": "unknown",
+              "reason": "御後底字被墨線與旁補文遮擋。"
+            }
+          ],
+          "marks": []
+        },
+        {
+          "id": "p0002-r006",
+          "layer": "main",
+          "text": "回答旁此段申進候",
+          "in_reading": true,
+          "bbox": [
+            728,
+            223,
+            762,
+            572
+          ],
+          "uncertainties": [
+            {
+              "start": 7,
+              "end": 8,
+              "reading": "候",
+              "candidates": [],
+              "reason": "行尾字與交叉圈線黏連。"
+            }
+          ],
+          "gaps": [],
+          "marks": [
+            {
+              "after": 0,
+              "kind": "circle",
+              "form": "○",
+              "position": "回答行頂前",
+              "certainty": "可見",
+              "display": "○"
+            }
+          ]
+        },
+        {
+          "id": "p0002-r007",
+          "layer": "paratext",
+          "text": "甲第□號",
+          "in_reading": false,
+          "bbox": [
+            1076,
+            245,
+            1109,
+            470
+          ],
+          "uncertainties": [
+            {
+              "start": 2,
+              "end": 3,
+              "reading": "□",
+              "candidates": [
+                "十二"
+              ],
+              "reason": "號數待定。"
+            }
+          ],
+          "gaps": [
+            {
+              "offset": 2,
+              "extent": "unknown",
+              "reason": "朱記編號中段難確定，非缺一字聲明。"
+            }
+          ],
+          "marks": []
+        },
+        {
+          "id": "p0002-r008",
+          "layer": "paratext",
+          "text": "交付相成度",
+          "in_reading": false,
+          "bbox": [
+            814,
+            607,
+            856,
+            848
+          ],
+          "uncertainties": [
+            {
+              "start": 0,
+              "end": 5,
+              "reading": "交付相成度",
+              "candidates": [],
+              "reason": "旁寫收尾筆畫黏連。"
+            }
+          ],
+          "gaps": [],
+          "marks": [
+            {
+              "after": 0,
+              "kind": "interlinear-correction",
+              "form": "粗黑夾寫",
+              "position": "出張費行左下",
+              "certainty": "確見形跡；文字未定",
+              "display": ""
+            }
+          ]
+        },
+        {
+          "id": "p0002-r009",
+          "layer": "paratext",
+          "text": "□",
+          "in_reading": false,
+          "bbox": [
+            758,
+            216,
+            796,
+            507
+          ],
+          "uncertainties": [],
+          "gaps": [
+            {
+              "offset": 0,
+              "extent": "unknown",
+              "reason": "粗筆旁改與主文相疊，未判字。"
+            }
+          ],
+          "marks": [
+            {
+              "after": 0,
+              "kind": "interlinear-correction",
+              "form": "粗黑塗改",
+              "position": "回答行右旁",
+              "certainty": "確見形跡；文字未定",
+              "display": ""
+            }
+          ]
+        },
+        {
+          "id": "p0002-r010",
+          "layer": "paratext",
+          "text": "△",
+          "in_reading": false,
+          "bbox": [
+            786,
+            193,
+            811,
+            222
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [
+            {
+              "after": 0,
+              "kind": "triangle",
+              "form": "△",
+              "position": "上緣",
+              "certainty": "可見",
+              "display": ""
+            }
+          ]
+        },
+        {
+          "id": "p0002-r011",
+          "layer": "paratext",
+          "text": "△",
+          "in_reading": false,
+          "bbox": [
+            824,
+            826,
+            847,
+            853
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [
+            {
+              "after": 0,
+              "kind": "triangle",
+              "form": "△",
+              "position": "下緣",
+              "certainty": "可見",
+              "display": ""
+            }
+          ]
+        },
+        {
+          "id": "p0002-r012",
+          "layer": "main",
+          "text": "明治十八年□月十七",
+          "in_reading": true,
+          "bbox": [
+            682,
+            271,
+            710,
+            487
+          ],
+          "uncertainties": [
+            {
+              "start": 5,
+              "end": 6,
+              "reading": "□",
+              "candidates": [
+                "一",
+                "五"
+              ],
+              "reason": "月份不從外部館目推定。"
+            },
+            {
+              "start": 7,
+              "end": 9,
+              "reading": "十七",
+              "candidates": [],
+              "reason": "朱書末筆甚淡。"
+            }
+          ],
+          "gaps": [
+            {
+              "offset": 5,
+              "extent": "unknown",
+              "reason": "一或五字連筆，暫不能判。"
+            }
+          ],
+          "marks": []
+        },
+        {
+          "id": "p0002-r013",
+          "layer": "paratext",
+          "text": "東□",
+          "in_reading": false,
+          "bbox": [
+            1115,
+            606,
+            1135,
+            805
+          ],
+          "uncertainties": [],
+          "gaps": [
+            {
+              "offset": 1,
+              "extent": "unknown",
+              "reason": "外緣字被書口疊葉遮住。"
+            }
+          ],
+          "marks": []
+        },
+        {
+          "id": "p0002-l001",
+          "layer": "main",
+          "text": "東京大學總理加藤弘之",
+          "in_reading": true,
+          "bbox": [
+            625,
+            441,
+            666,
+            770
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0002-l002",
+          "layer": "main",
+          "text": "專門學務局長",
+          "in_reading": true,
+          "bbox": [
+            566,
+            351,
+            612,
+            533
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0002-l003",
+          "layer": "main",
+          "text": "文部大書記官濱尾新殿",
+          "in_reading": true,
+          "bbox": [
+            501,
+            370,
+            552,
+            719
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0002-l004",
+          "layer": "paratext",
+          "text": "二百八十四",
+          "in_reading": false,
+          "bbox": [
+            239,
+            384,
+            258,
+            434
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0002-l005",
+          "layer": "paratext",
+          "text": "東□",
+          "in_reading": false,
+          "bbox": [
+            226,
+            606,
+            248,
+            805
+          ],
+          "uncertainties": [],
+          "gaps": [
+            {
+              "offset": 1,
+              "extent": "unknown",
+              "reason": "後段被疊葉遮蔽。"
+            }
+          ],
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "https://uta.u-tokyo.ac.jp/uta/iiif/2/79d49f0a53291a9ab046f0611288dab6/canvas/p3",
+      "label": "3",
+      "image_sha256": "f8916f05971d307502afb8ab56c169700942f8f5f49523d942cfeed8002080a2",
+      "state": "reviewed",
+      "note": "右葉正文區淡墨為前張背透，不讀作正文；左紅格是本案實體來文，本文及末兩側落款、紅文號和兩印獨立記錄。",
+      "columns": [
+        {
+          "id": "p0003-r001",
+          "layer": "paratext",
+          "text": "東□",
+          "in_reading": false,
+          "bbox": [
+            1114,
+            605,
+            1138,
+            807
+          ],
+          "uncertainties": [],
+          "gaps": [
+            {
+              "offset": 1,
+              "extent": "unknown",
+              "reason": "後段受書口遮擋。"
+            }
+          ],
+          "marks": []
+        },
+        {
+          "id": "p0003-l001",
+          "layer": "main",
+          "text": "本月廿四日千葉縣立醫學校",
+          "in_reading": true,
+          "bbox": [
+            596,
+            227,
+            634,
+            770
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0003-l002",
+          "layer": "main",
+          "text": "卒業証書授與式執行ニ付當省",
+          "in_reading": true,
+          "bbox": [
+            566,
+            227,
+            602,
+            770
+          ],
+          "uncertainties": [
+            {
+              "start": 2,
+              "end": 3,
+              "reading": "証",
+              "candidates": [
+                "證"
+              ],
+              "reason": "右部形體暫判正。"
+            }
+          ],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0003-l003",
+          "layer": "main",
+          "text": "ヨリ臨塲之儀該縣令ヨリ上申有之",
+          "in_reading": true,
+          "bbox": [
+            535,
+            227,
+            572,
+            770
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0003-l004",
+          "layer": "main",
+          "text": "候處今囘ハ三宅部長臨塲之儀該",
+          "in_reading": true,
+          "bbox": [
+            503,
+            227,
+            541,
+            770
+          ],
+          "uncertainties": [
+            {
+              "start": 0,
+              "end": 2,
+              "reading": "候處",
+              "candidates": [
+                "然ル處"
+              ],
+              "reason": "行首連筆候選。"
+            }
+          ],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0003-l005",
+          "layer": "main",
+          "text": "縣ヘ指令可致候ニ付右臨塲之儀同",
+          "in_reading": true,
+          "bbox": [
+            470,
+            227,
+            511,
+            770
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0003-l006",
+          "layer": "main",
+          "text": "部長ニハ差支無之趣ニ有之候得共",
+          "in_reading": true,
+          "bbox": [
+            437,
+            227,
+            477,
+            770
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0003-l007",
+          "layer": "main",
+          "text": "尚貴學ヨリ御通達相成度此段申進",
+          "in_reading": true,
+          "bbox": [
+            404,
+            227,
+            445,
+            770
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0003-l008",
+          "layer": "main",
+          "text": "候也",
+          "in_reading": true,
+          "bbox": [
+            368,
+            227,
+            412,
+            348
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0003-l009",
+          "layer": "main",
+          "text": "明治十八年□月十六",
+          "in_reading": true,
+          "bbox": [
+            334,
+            253,
+            378,
+            467
+          ],
+          "uncertainties": [
+            {
+              "start": 5,
+              "end": 6,
+              "reading": "□",
+              "candidates": [
+                "一",
+                "五"
+              ],
+              "reason": "一字候選，未依前件日期或書目推補。"
+            },
+            {
+              "start": 7,
+              "end": 9,
+              "reading": "十六",
+              "candidates": [
+                "廿"
+              ],
+              "reason": "日數連筆。"
+            }
+          ],
+          "gaps": [
+            {
+              "offset": 5,
+              "extent": "unknown",
+              "reason": "月份連寫，未確定。"
+            }
+          ],
+          "marks": []
+        },
+        {
+          "id": "p0003-l010",
+          "layer": "main",
+          "text": "專門學務局長",
+          "in_reading": true,
+          "bbox": [
+            313,
+            389,
+            350,
+            626
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0003-l011",
+          "layer": "main",
+          "text": "文部大書記官濱尾新",
+          "in_reading": true,
+          "bbox": [
+            279,
+            410,
+            319,
+            717
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0003-l012",
+          "layer": "main",
+          "text": "東京大學總理加藤弘之殿",
+          "in_reading": true,
+          "bbox": [
+            245,
+            247,
+            289,
+            651
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0003-l013",
+          "layer": "paratext",
+          "text": "專□十八□",
+          "in_reading": false,
+          "bbox": [
+            637,
+            239,
+            661,
+            491
+          ],
+          "uncertainties": [
+            {
+              "start": 2,
+              "end": 4,
+              "reading": "十八",
+              "candidates": [],
+              "reason": "紅字筆形暫讀。"
+            }
+          ],
+          "gaps": [
+            {
+              "offset": 1,
+              "extent": "unknown",
+              "reason": "朱筆連書不清，各局部未判字數。"
+            },
+            {
+              "offset": 4,
+              "extent": "unknown",
+              "reason": "朱筆連書不清，各局部未判字數。"
+            }
+          ],
+          "marks": []
+        },
+        {
+          "id": "p0003-l014",
+          "layer": "paratext",
+          "text": "□",
+          "in_reading": false,
+          "bbox": [
+            270,
+            710,
+            333,
+            774
+          ],
+          "uncertainties": [],
+          "gaps": [
+            {
+              "offset": 0,
+              "extent": "unknown",
+              "reason": "官印篆字密小，不能完整讀。"
+            }
+          ],
+          "marks": [
+            {
+              "after": 0,
+              "kind": "stamp",
+              "form": "方形朱印",
+              "position": "濱尾新署名下",
+              "certainty": "確見形跡；文字未定",
+              "display": ""
+            }
+          ]
+        },
+        {
+          "id": "p0003-l015",
+          "layer": "paratext",
+          "text": "□",
+          "in_reading": false,
+          "bbox": [
+            541,
+            75,
+            577,
+            126
+          ],
+          "uncertainties": [],
+          "gaps": [
+            {
+              "offset": 0,
+              "extent": "unknown",
+              "reason": "淡朱印痕未能辨字。"
+            }
+          ],
+          "marks": [
+            {
+              "after": 0,
+              "kind": "stamp",
+              "form": "淡紅印痕",
+              "position": "左頂緣",
+              "certainty": "確見形跡；文字未定",
+              "display": ""
+            }
+          ]
+        },
+        {
+          "id": "p0003-l016",
+          "layer": "paratext",
+          "text": "二百八十五",
+          "in_reading": false,
+          "bbox": [
+            239,
+            337,
+            254,
+            398
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0003-l017",
+          "layer": "paratext",
+          "text": "東□",
+          "in_reading": false,
+          "bbox": [
+            226,
+            604,
+            247,
+            784
+          ],
+          "uncertainties": [],
+          "gaps": [
+            {
+              "offset": 1,
+              "extent": "unknown",
+              "reason": "餘欄邊筆畫受遮擋。"
+            }
+          ],
+          "marks": []
+        }
+      ]
+    }
+  ],
+  "version_doi": "10.5281/zenodo.25113204",
+  "concept_doi": "10.5281/zenodo.25113203"
+}
